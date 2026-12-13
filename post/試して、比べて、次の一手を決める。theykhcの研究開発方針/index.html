@@ -14,17 +14,28 @@ h1{font-size:clamp(2.2rem,7vw,4.6rem);line-height:1.08;margin:.4em 0 .35em;lette
 section{margin-top:45px;padding-top:28px;border-top:1px solid var(--line)}h2{font-size:1.15rem;color:var(--accent);margin:0 0 12px}p{margin:.7em 0}.note{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 24px;color:var(--muted)}
 a{color:#c7dded}footer{margin-top:50px;color:var(--muted);font-size:.9rem}@media(max-width:600px){main{padding-top:70px}.note{padding:18px}}
 h1{font-size:clamp(1.65rem,4vw,2.65rem);line-height:1.55;letter-spacing:.02em}main{padding-top:64px}h1 span{display:block;font-size:.65em;color:var(--accent);margin-top:.6em}</style>
-</head>
+<style>
+.preview{margin:24px 0;overflow:hidden;border:1px solid #374961;border-radius:18px;background:#0e1826;display:block;text-decoration:none}.preview img{width:100%;height:auto;display:block}.blurb{padding:16px 20px;display:block}.blurb strong{display:block;font-size:clamp(1rem,3vw,1.27rem);color:#f5f6ff}.blurb span{color:#89e6db;font-size:.93rem}.preview:hover{border-color:#79c6c8}
+.compare{margin:20px 0 10px;display:flex;flex-wrap:wrap;gap:9px;align-items:center}.compare input{position:absolute;opacity:0;width:1px;height:1px}.compare label{cursor:pointer;border:1px solid #516379;border-radius:25px;padding:6px 15px;font-size:.9rem}.compare input:checked+label{color:#062427;background:#8eeadd;border-color:#8eeadd}.compare input:focus-visible+label{outline:2px solid white;outline-offset:3px}.compare figure{margin:4px 0 0;display:none;width:100%;border-radius:16px;overflow:hidden;background:#0b1626}.compare img{width:100%;height:auto;display:block}.compare figcaption{padding:12px 16px;color:#cfe1f2;font-size:.94rem}#orbit:checked~.orbit,#arc:checked~.arc{display:block}
+</style></head>
 <body>
 <main>
 <div class="mark">TheYKHC</div>
 <div class="state">RESEARCH &amp; DEVELOPMENT　 /　 2026.12.13</div>
 <h1>試して、比べて、次の一手を決める。<span>TheYKHCの研究開発方針</span></h1>
-<p class="lead">展示会の受付を増やしたら、入口の行列は短くなる。では、会場の中はどうなるだろう。</p>
+<h2 style="color:#ffe1a7;margin-top:1.4em">同じ窓に光を届ける。どの道を通す？</h2>
+<p>青緑の輪を少し動かすと、光はゆるく曲がったり、ぐるりと一周したりします。試作ゲームの二つの場面を切り替えて、金色の点線をたどってみてください。</p>
+<div class="compare" role="group" aria-label="試作ゲームの画面を切り替える">
+<input id="orbit" type="radio" name="route" checked><label for="orbit">一周する光</label>
+<input id="arc" type="radio" name="route"><label for="arc">近道する光</label>
+<figure class="orbit"><img width="1920" height="1040" src="/light-orbit.webp" alt="左から来た光が青緑の輪を一周し、右の金色の観測窓に届くゲーム画面"><figcaption>輪の下を通った光が一周してから、右の観測窓へ。どこで進路が変わったでしょう？</figcaption></figure>
+<figure class="arc"><img width="1920" height="1040" src="/light-arc.webp" alt="光が青緑の輪の下で緩やかに曲がり、同じ観測窓に届くゲーム画面"><figcaption>今度は輪の下をかすめて観測窓へ。光源もゴールも同じです。</figcaption></figure>
+</div><p style="color:var(--muted);font-size:.84rem">試作ゲームの画面です。光の動きにはゲーム独自のルールを使っています。</p>
 <p>ひとつの工夫が、別の場所にどんな変化をもたらすのか。TheYKHCは、基礎研究で培った「条件を変え、結果を比べる」という方法を、学びと設計の現場で使える道具にすることを目指しています。</p>
 <section><h2>科学を、自分で試せる体験に</h2>
 <p>宇宙を題材に、まず自分で結果を予想する。条件をひとつ変えて、画面の中で何が起きるかを観察する。予想と違ったら、その理由を考えてもう一度試す。そんな試行錯誤を楽しめるゲームや科学教材の開発に取り組みます。</p></section>
 <section><h2>設計案を、実施する前に比べる</h2>
+<p class="lead">展示会の受付を増やしたら、入口の行列は短くなる。では、会場の中はどうなるだろう。</p>
 <p>店舗や展示会の運営では、来場者の待ち時間と場内の混雑を一緒に考える必要があります。現状と改善案を同じ条件で見比べ、どこに人を配置するかを話し合えるシミュレーションの活用を探ります。</p>
 <p>二つの分野に共通するのは、使う人が「次はここを変えてみよう」と自分で判断できることです。今後は、学ぶ人が予想の根拠を説明できるか、設計する人が案を選ぶ理由を共有できるかを確かめながら、実用化を進めます。</p></section>
 <footer><a href="/">← TheYKHC トップへ戻る</a></footer>
